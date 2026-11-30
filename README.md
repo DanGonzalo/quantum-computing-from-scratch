@@ -53,6 +53,44 @@ not a physical quantum processor.
 
 Results may vary between executions.
 
+## Experiment 02 — Quantum Gates & Interference
+
+This experiment explores Pauli gates, quantum phase
+and quantum interference.
+
+### Methodology
+
+- Initialize a single qubit in state |0⟩.
+- Apply X, Y, Z, HH and HZH circuits.
+- Simulate 1,000 measurements per circuit.
+- Analyze and visualize the results.
+
+### Experimental Results
+
+| Circuit | State 0 | State 1 |
+|---------|--------:|--------:|
+| Pauli-X | 0       | 1000    |
+| Pauli-Y | 0       | 1000    |
+| Pauli-Z | 1000    | 0       |
+| HH      | 1000    | 0       |
+| HZH     | 0       | 1000    |
+
+![Quantum Gates and Interference](figures/quantum_gates_interference.png)
+
+### Conclusion
+
+Quantum interference allows relative phase differences
+to influence measurement outcomes.
+
+- HH = I
+- HZH = X
+
+All 5,000 measurements were simulated using Qiskit Aer,
+without physical quantum hardware.
+
+[Explore the notebook](notebooks/02_quantum_gates.ipynb)
+
+
 ## Installation
 
 ```bash
@@ -70,7 +108,9 @@ and execute all cells in order.
 - [x] Quantum measurement
 - [x] Quantum simulation
 - [x] Data visualization
-- [ ] Quantum gates
+- [x] Quantum gates
+- [x] Quantum phase
+- [x] Quantum interference
 - [ ] Quantum entanglement
 - [ ] Bell states
 - [ ] Quantum algorithms
