@@ -90,7 +90,55 @@ without physical quantum hardware.
 
 [Explore the notebook](notebooks/02_quantum_gates.ipynb)
 
+## Experiment 03 — Quantum Entanglement & Bell States
 
+This experiment explores quantum entanglement
+using two qubits, a Hadamard gate and a CNOT gate.
+
+### Methodology
+
+- Initialize two qubits in state |00⟩.
+- Apply a Hadamard gate to the first qubit.
+- Apply a CNOT gate to create a Bell state.
+- Perform 10,000 simulated measurements in the Z basis.
+- Perform 10,000 simulated measurements in the X basis.
+- Compare and visualize the results.
+
+### Experimental Results
+
+| Outcome | Z basis | X basis | Expected probability |
+|---------|---------|---------|----------------------|
+| 00 | 4974 | 4891 | 50% |
+| 01 | 0 | 0 | 0% |
+| 10 | 0 | 0 | 0% |
+| 11 | 5026 | 5109 | 50% |
+| Total | 10000 | 10000 | 100% |
+
+![Quantum Entanglement](figures/quantum_entanglement.png)
+
+### Key Findings
+
+- 20,000 simulated circuit executions.
+- 100% matching outcomes in both measurement bases.
+- No mismatched outcomes (01 or 10).
+- Observed probabilities are consistent with theory.
+
+### Conclusion
+
+The results demonstrate the expected correlations
+of a Bell state in two complementary measurement bases.
+
+These correlations support entanglement under
+trusted quantum measurement assumptions.
+
+This experiment was performed using Qiskit Aer,
+not a physical quantum processor.
+
+Results may vary between executions.
+
+[View Experiment Notebook](notebooks/03_quantum_entanglement.ipynb)
+
+---
 ## Installation
 
 ```bash
@@ -111,8 +159,8 @@ and execute all cells in order.
 - [x] Quantum gates
 - [x] Quantum phase
 - [x] Quantum interference
-- [ ] Quantum entanglement
-- [ ] Bell states
+- [x] Quantum entanglement
+- [x] Bell states
 - [ ] Quantum algorithms
 - [ ] Quantum Machine Learning
 
