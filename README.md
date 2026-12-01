@@ -139,6 +139,60 @@ Results may vary between executions.
 [View Experiment Notebook](notebooks/03_quantum_entanglement.ipynb)
 
 ---
+## Experiment 04 — Deutsch-Jozsa Algorithm
+
+This experiment explores a fundamental quantum algorithm
+designed to distinguish constant and balanced functions.
+
+### Objective
+
+Demonstrate the theoretical quantum query advantage
+using the Deutsch-Jozsa algorithm.
+
+### Methodology
+
+- Initialize two input qubits and one auxiliary qubit.
+- Apply Pauli-X and Hadamard gates.
+- Implement a constant oracle.
+- Implement a balanced XOR oracle using CNOT gates.
+- Apply quantum interference and measure the input qubits.
+- Simulate 1,000 shots per circuit using Qiskit Aer.
+
+### Experimental Results
+
+| Oracle | State | Measurements | Accuracy |
+|---|---|---:|---:|
+| Constant | 00 | 1000 | 100% |
+| Balanced | 11 | 1000 | 100% |
+
+### Data Visualization
+
+![Deutsch-Jozsa Algorithm](figures/deutsch_jozsa.png)
+
+### Classical vs Quantum
+
+For two input bits:
+
+- Classical deterministic algorithm: up to 3 queries.
+- Quantum algorithm: 1 oracle query.
+
+### Conclusion
+
+The Deutsch-Jozsa algorithm successfully distinguished
+both tested functions with 100% accuracy in simulation.
+
+This experiment illustrates how quantum superposition
+and interference can reduce the number of oracle queries.
+
+The query advantage does not necessarily imply
+a real-world execution time advantage.
+
+All results were obtained using an ideal quantum
+simulator, not a physical quantum processor.
+
+[View Experiment Notebook](notebooks/04_deutsch_jozsa.ipynb)
+
+---
 ## Installation
 
 ```bash
@@ -161,7 +215,7 @@ and execute all cells in order.
 - [x] Quantum interference
 - [x] Quantum entanglement
 - [x] Bell states
-- [ ] Quantum algorithms
+- [x] Quantum algorithms
 - [ ] Quantum Machine Learning
 
 ## Author
