@@ -193,6 +193,59 @@ simulator, not a physical quantum processor.
 [View Experiment Notebook](notebooks/04_deutsch_jozsa.ipynb)
 
 ---
+## Experiment 05 — Quantum Machine Learning
+
+### Objective
+
+Build and train a hybrid quantum-classical
+model for binary classification using Python,
+Qiskit and SciPy.
+
+### Methodology
+
+- 100 synthetic data samples
+- Two input features
+- Two-qubit quantum circuit
+- Ry rotation gates for data encoding
+- CNOT gate
+- Two trainable parameters
+- COBYLA classical optimizer
+- Mean Squared Error loss function
+- 80% training / 20% testing split
+
+### Experimental Results
+
+| Metric | Result |
+|---|---:|
+| Initial training accuracy | 48.75% |
+| Final training accuracy | 95.00% |
+| Test accuracy | 90.00% |
+| Initial loss | 0.4033 |
+| Final loss | 0.1563 |
+| Loss reduction | 61.2% |
+
+### Data Visualization
+
+![Quantum Machine Learning](figures/quantum_machine_learning.png)
+
+### Conclusion
+
+The hybrid quantum-classical model successfully
+learned a nonlinear binary classification task.
+
+Training accuracy improved from 48.75% to 95%,
+while test accuracy reached 90%.
+
+This experiment was performed using an ideal
+quantum statevector simulation and synthetic data,
+with only 20 test samples.
+
+These results do not demonstrate a quantum
+advantage over classical machine learning.
+
+[View Experiment Notebook](notebooks/05_quantum_machine_learning.ipynb)
+
+---
 ## Installation
 
 ```bash
@@ -216,7 +269,7 @@ and execute all cells in order.
 - [x] Quantum entanglement
 - [x] Bell states
 - [x] Quantum algorithms
-- [ ] Quantum Machine Learning
+- [x] Quantum Machine Learning
 
 ## Author
 
