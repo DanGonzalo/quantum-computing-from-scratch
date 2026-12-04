@@ -246,6 +246,66 @@ advantage over classical machine learning.
 [View Experiment Notebook](notebooks/05_quantum_machine_learning.ipynb)
 
 ---
+## Experiment 06 — Grover's Algorithm
+
+### Objective
+
+Implement Grover's quantum search algorithm to identify
+a target state among eight possible quantum states.
+
+### Methodology
+
+- Initialize a three-qubit quantum circuit.
+- Create a uniform superposition using Hadamard gates.
+- Build a quantum oracle targeting the state |110>.
+- Implement the Grover diffusion operator.
+- Apply two Grover iterations.
+- Simulate 10,000 measurements using Qiskit Aer.
+- Visualize and analyze the results.
+
+### Results
+
+| Stage | Success Probability |
+|---|---:|
+| Initial superposition | 12.50% |
+| First Grover iteration | 78.125% |
+| Second Grover iteration | 94.53% |
+| Simulated measurements | 94.57% |
+
+The target state was measured 9,457 times
+out of 10,000 simulated shots.
+
+![Grover Algorithm](figures/grover_algorithm.png)
+
+### Key Concepts
+
+- Quantum search
+- Quantum oracle
+- Phase inversion
+- Amplitude amplification
+- Quantum diffusion
+- Quantum query complexity
+
+### Conclusion
+
+Grover's algorithm increased the probability of finding
+the target state from 12.50% to 94.53% after two iterations.
+
+The simulated success rate of 94.57% closely matches
+the theoretical prediction.
+
+Grover's algorithm provides a quadratic query advantage
+for unstructured search under the oracle model.
+
+This experiment was performed using an ideal quantum
+simulator, not a physical quantum processor.
+
+The results do not demonstrate a real-world
+execution time advantage.
+
+[View Experiment Notebook](notebooks/06_grover_algorithm.ipynb)
+
+---
 ## Installation
 
 ```bash
@@ -256,6 +316,8 @@ Open the notebook in Jupyter or Visual Studio Code
 and execute all cells in order.
 
 ## Learning Roadmap
+
+### Phase 1 — Quantum Computing Fundamentals
 
 - [x] Quantum computing environment
 - [x] First qubit
@@ -270,6 +332,15 @@ and execute all cells in order.
 - [x] Bell states
 - [x] Quantum algorithms
 - [x] Quantum Machine Learning
+
+### Phase 2 — Advanced Quantum Computing & Applications
+
+- [x] Grover's Search Algorithm
+- [ ] Quantum Teleportation
+- [ ] Quantum Fourier Transform
+- [ ] Classical vs Quantum Machine Learning
+- [ ] Quantum Optimization (QAOA)
+- [ ] Real Quantum Hardware
 
 ## Author
 
