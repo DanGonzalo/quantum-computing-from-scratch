@@ -306,6 +306,50 @@ execution time advantage.
 [View Experiment Notebook](notebooks/06_grover_algorithm.ipynb)
 
 ---
+## Experiment 07 — Quantum Teleportation
+
+### Objective
+
+Transfer a quantum state from Alice to Bob using
+quantum entanglement and classical communication.
+
+### Methodology
+
+- Prepare an arbitrary single-qubit state.
+- Create an entangled Bell pair.
+- Perform Alice's quantum measurements.
+- Apply conditional X and Z corrections to Bob's qubit.
+- Simulate the protocol using Qiskit Aer.
+- Calculate quantum state fidelity.
+
+### Results
+
+| Metric | Value |
+|---|---:|
+| Qubits | 3 |
+| Classical bits | 2 |
+| Simulation shots | 10,000 |
+| Teleportation fidelity | 100.00% |
+
+### Visualization
+
+![Quantum Teleportation](figures/quantum_teleportation.png)
+
+### Conclusion
+
+The experiment successfully reproduced the original
+quantum state on Bob's qubit, preserving its
+amplitudes and relative phase.
+
+Quantum teleportation transfers quantum information,
+not physical matter, and requires classical communication.
+
+The experiment was performed using an ideal quantum
+simulator without noise, not a physical quantum processor.
+
+[View Experiment Notebook](notebooks/07_quantum_teleportation.ipynb)
+
+---
 ## Installation
 
 ```bash
@@ -336,7 +380,7 @@ and execute all cells in order.
 ### Phase 2 — Advanced Quantum Computing & Applications
 
 - [x] Grover's Search Algorithm
-- [ ] Quantum Teleportation
+- [x] Quantum Teleportation
 - [ ] Quantum Fourier Transform
 - [ ] Classical vs Quantum Machine Learning
 - [ ] Quantum Optimization (QAOA)
