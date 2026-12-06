@@ -350,6 +350,75 @@ simulator without noise, not a physical quantum processor.
 [View Experiment Notebook](notebooks/07_quantum_teleportation.ipynb)
 
 ---
+## Experiment 08 — Quantum Fourier Transform (QFT)
+
+### Objective
+
+Implement the Quantum Fourier Transform manually using
+quantum gates, analyze complex amplitudes and phase
+distribution, and reconstruct the original quantum state
+using the inverse QFT.
+
+### Methodology
+
+- Prepare a three-qubit quantum state |001>.
+- Construct the QFT using Hadamard, Controlled Phase
+  and SWAP gates.
+- Analyze quantum probabilities and complex amplitudes.
+- Compare quantum results with NumPy's normalized
+  inverse Fourier transform.
+- Apply the inverse Quantum Fourier Transform.
+- Calculate state reconstruction fidelity.
+- Validate all eight computational basis states.
+
+### Experimental Results
+
+| Metric | Result |
+|---|---:|
+| Number of qubits | 3 |
+| Quantum basis states | 8 |
+| Hadamard gates | 3 |
+| Controlled Phase gates | 3 |
+| SWAP gates | 1 |
+| Probability per state after QFT | 12.50% |
+| Amplitude magnitude | 0.3536 |
+| Phase increment | 45° |
+| Mathematical validation | True |
+| Basis states validated | 8/8 |
+| Reconstruction fidelity | 100.00% |
+
+### State Reconstruction
+
+![Quantum Fourier Transform](figures/quantum_fourier_transform.png)
+
+### Quantum Phase Distribution
+
+![Quantum Phase Distribution](figures/quantum_fourier_phases.png)
+
+### Conclusion
+
+The manually implemented Quantum Fourier Transform
+successfully matched the mathematical Fourier transform
+for all eight computational basis states within
+numerical precision.
+
+The inverse QFT recovered the original quantum state
+with 100% fidelity to the reported precision.
+
+This experiment demonstrates quantum phase encoding,
+unitary transformations and quantum reversibility.
+
+All results were obtained using ideal statevector
+simulation, without hardware noise.
+
+These results do not demonstrate a practical
+quantum computational advantage.
+
+[View Experiment Notebook](notebooks/08_quantum_fourier_transform.ipynb)
+
+---
+
+
 ## Installation
 
 ```bash
@@ -381,7 +450,7 @@ and execute all cells in order.
 
 - [x] Grover's Search Algorithm
 - [x] Quantum Teleportation
-- [ ] Quantum Fourier Transform
+- [x] Quantum Fourier Transform
 - [ ] Classical vs Quantum Machine Learning
 - [ ] Quantum Optimization (QAOA)
 - [ ] Real Quantum Hardware
